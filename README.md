@@ -1,60 +1,38 @@
 # SBI PO 2027 Preparation Tracker
 
-A central repository for planning, tracking, and reviewing preparation for the SBI Probationary Officer (PO) 2027 examination.
+Central planning and progress repository for SBI PO 2027 preparation.
 
-## Purpose
-
-This repository is the preparation record and source of truth for:
-
-- Syllabus coverage and topic completion
-- Daily and weekly study plans
-- Practice and mock-test scores
-- Accuracy, speed, and weak-area analysis
-- Revision history and pending actions
-- Resource references and official exam updates
-
-Detailed teaching and subject practice remain in their dedicated ChatGPT project chats. This repository stores structured progress records and planning documents.
+## Purpose and operating model
+- This repository is the central source of truth for syllabus coverage, plans, study logs, test results, revision and resources.
+- Teaching and subject practice happen in dedicated ChatGPT project chats.
+- The Master Planning & Strategy chat owns the overall roadmap and consolidated review.
+- Only actual study, attempts and scores are recorded. No assumed or fabricated progress.
 
 ## Preparation baseline
-
-| Item | Current baseline |
+| Item | Baseline |
 |---|---|
-| Target examination | SBI PO 2027 |
+| Target | SBI PO 2027 |
 | Attempt | First attempt |
 | Current level | Beginner overall |
-| Quantitative aptitude | Average; basic calculations known |
+| Quantitative Aptitude | Average; basic calculations known |
 | English | Basic |
-| Preferred teaching language | English |
-| Available study time | 5–6 hours per day |
+| Teaching language | English |
+| Daily study availability | 5–6 hours |
+| Available Quant resource | R.S. Aggarwal, Quantitative Aptitude (Fully Solved), S. Chand; older edition |
 
-These are the initial planning inputs and should be revised when the preparation assessment changes.
+## Project chat map
+| Chat | Responsibility |
+|---|---|
+| Master Planning & Strategy | Syllabus, roadmap, weekly priorities, consolidated progress |
+| Quantitative Aptitude | Concepts, examples, practice and tests |
+| Reasoning Ability | Concepts, puzzles and practice |
+| English Language | Grammar, vocabulary, reading comprehension and tests |
+| General & Banking Awareness | Banking, economy and current affairs |
+| Data Analysis & Interpretation | Mains-level DI and calculations |
+| Mock Tests & Performance | Mock analysis, scores and weak areas |
+| Descriptive & Interview Preparation | Writing, communication and interview preparation |
 
-## Subject-wise study areas
-
-### Prelims
-
-1. Quantitative Aptitude
-2. Reasoning Ability
-3. English Language
-
-### Mains
-
-1. Reasoning & Computer Aptitude
-2. Data Analysis & Interpretation
-3. General / Economy / Banking Awareness
-4. English Language
-5. Descriptive Writing
-
-### Phase III
-
-1. Psychometric Test
-2. Group Exercise
-3. Personal Interview
-
-The official SBI PO 2027 notification will be treated as authoritative for the final pattern, eligibility, dates, and syllabus. Until it is released, exam-pattern details are provisional and must be re-verified.
-
-## Repository structure (planned)
-
+## Repository structure
 ```text
 bpo-prep/
 ├── README.md
@@ -73,63 +51,43 @@ bpo-prep/
     └── resource-register.md
 ```
 
-Files will be added incrementally after their columns, status definitions, and update workflow are agreed. Avoid maintaining duplicate or conflicting progress records.
+## Current planning status — 14 December 2026
+Today is reserved for planning and repository setup. No study hours or topic completion are recorded for today.
 
-## Initial progress snapshot
+Study is planned to begin on **15 December 2026**:
+- Quant Day 1: Number System.
+- Quant Day 2: Simplification & Approximation.
 
-| Work item | Status | Notes |
-|---|---|---|
-| Master preparation roadmap | Started | Maintained in the project planning chat |
-| Quantitative Aptitude – Number System | Lesson delivered | Homework assessment pending |
-| Quantitative Aptitude – Simplification & Approximation | Not started | Next planned topic |
-| Reasoning Ability | Not started | Separate subject chat |
-| English Language | Not started | Separate subject chat |
-| General / Banking Awareness | Not started | Separate subject chat |
-| Data Analysis & Interpretation | Not started | Separate subject chat |
-| Mock-test baseline | Not started | Record after first diagnostic mock |
-
-A topic should be marked **Completed** only after learning, practice, and an assessment. Lesson delivery alone does not count as completion.
+Number System has had a lesson delivered previously, but its homework assessment is still pending. Simplification & Approximation has not yet been studied. See syllabus/topic-status.csv for the detailed record.
 
 ## Study workflow
-
 1. Learn concepts from fundamentals.
-2. Solve worked examples.
+2. Work through examples.
 3. Complete independent practice.
-4. Take a timed topic test.
-5. Record score, accuracy, time, and mistakes.
-6. Review weak concepts and schedule revision.
+4. Take a timed or appropriately scoped topic test.
+5. Record score, accuracy, time and mistakes.
+6. Review errors and schedule revision.
 7. Update the central progress files.
 
-## Progress status definitions
-
-- **Not started** — No study completed.
-- **In progress** — Learning or practice is underway.
-- **Needs revision** — Initial learning is done, but retention or accuracy needs work.
-- **Assessment pending** — Practice is done; a test or review remains.
-- **Completed** — Topic passed the agreed assessment threshold.
-- **On hold** — Temporarily paused with a reason recorded.
+## Status definitions
+- Not started — no study completed.
+- In progress — learning or practice underway.
+- Assessment pending — practice/lesson done; assessment remains.
+- Needs revision — initial learning done but retention or accuracy needs work.
+- Completed — topic passed the agreed assessment and error review.
+- On hold — temporarily paused with reason recorded.
 
 ## Data quality rules
-
-- Record actual dates, scores, question counts, and time spent; do not estimate missing values.
-- Keep attempted, correct, incorrect, and unattempted counts distinct.
-- Calculate accuracy using correct answers divided by attempted questions.
-- Record negative marking separately where applicable.
-- Preserve historical test records; add a new row instead of overwriting an old attempt.
-- Label unofficial or expected exam information clearly.
-- Verify exam-specific facts against the official SBI Careers notification.
+- Record actual dates, time, scores and question counts.
+- Keep attempted, correct, incorrect and unattempted counts distinct.
+- Accuracy = correct ÷ attempted × 100.
+- Preserve historical attempts by adding rows; do not overwrite past test records.
+- Mark provisional exam information clearly.
+- Verify final exam pattern, dates, eligibility and syllabus against the official SBI PO 2027 notification.
 
 ## Official reference
+- [SBI Careers — Current recruitment advertisements](https://sbi.co.in/web/careers/current-openings)
+- [Reserve Bank of India](https://www.rbi.org.in/)
 
-- [SBI Careers – Current recruitment advertisements](https://sbi.co.in/web/careers/current-openings)
-
-## Update convention
-
-Use clear commit messages, for example:
-
-- `docs: add master SBI PO syllabus`
-- `data: record weekly study progress`
-- `data: add topic test result`
-- `docs: update preparation roadmap`
-
-This repository is intended to provide a factual, auditable record of preparation—not to replace actual study, practice, or performance analysis.
+## Commit convention
+Examples: `docs: add master SBI PO syllabus`, `data: record topic test result`, `data: update weekly study progress`.
