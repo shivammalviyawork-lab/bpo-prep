@@ -17,7 +17,10 @@ Central planning and progress repository for SBI PO 2027 preparation.
 | Quantitative Aptitude | Average; basic calculations known |
 | English | Basic |
 | Teaching language | English |
-| Daily study availability | 5–6 hours |
+| Daily study target | 5 hours, subject to weekly review |
+| Professional context | Working professional; Senior Software Engineer at HCL Software, Noida |
+| Experience | 4+ years of professional experience |
+| Birth year | 2000 |
 | Available Quant resource | R.S. Aggarwal, Quantitative Aptitude (Fully Solved), S. Chand; older edition |
 
 ## Project chat map
@@ -51,14 +54,41 @@ bpo-prep/
     └── resource-register.md
 ```
 
-## Current planning status — 14 December 2026
-Today is reserved for planning and repository setup. No study hours or topic completion are recorded for today.
+## Approved preparation strategy
+**Approved on 14 December 2026.**
+- December: foundation/transition phase. Study all four core areas daily, with one rotating main focus. Build fundamentals and consistency; do not make December Quant-only.
+- January 2027: move to the structured daily timetable once the foundation is ready. The January routine is intended to be followed consistently, with weekly review and adjustments based on evidence.
+- Daily target: 5 hours net study time, split into manageable sessions around professional work. Do not assume fixed clock times; log actual study time.
+- All subjects remain active throughout the foundation phase. The main-focus rotation provides extra depth without dropping the other subjects.
 
-Study is planned to begin on **15 December 2026**:
-- Quant Day 1: Number System.
-- Quant Day 2: Simplification & Approximation.
+## Daily allocation — December foundation phase (5 hours)
+| Activity | Time |
+|---|---:|
+| Quantitative Aptitude | 75 min |
+| Reasoning Ability | 75 min |
+| English Language | 60 min |
+| General/Banking Awareness | 30 min |
+| Calculation practice | 30 min |
+| Revision and error log | 30 min |
+| **Total** | **5 hours** |
 
-Number System has had a lesson delivered previously, but its homework assessment is still pending. Simplification & Approximation has not yet been studied. See syllabus/topic-status.csv for the detailed record.
+## Structured daily allocation — January onward (5 hours 45 minutes)
+| Activity | Time |
+|---|---:|
+| Quantitative Aptitude | 90 min |
+| Reasoning Ability | 90 min |
+| English Language | 60 min |
+| General/Banking Awareness | 45 min |
+| Calculation practice | 30 min |
+| Revision and error log | 30 min |
+| **Total** | **5 hr 45 min** |
+
+January's stricter routine starts when the foundation is sufficiently established, with readiness reviewed at the end of December. Since this is preparation alongside a full-time software engineering role, study blocks can be split before/after work or across available breaks. The target is net focused study time, not time with books open.
+
+## First study days
+- 14 December 2026: planning only; no study hours or topic completion.
+- 15 December 2026: planned start. Quant Day 1 (Number System) and Day 2 (Simplification & Approximation) were already assigned in the Quant chat. Fit these into the main-focus block and complete the other daily subject sessions as time permits.
+- Record actual time and assessment results after study. Planned work is not completed work.
 
 ## Study workflow
 1. Learn concepts from fundamentals.
