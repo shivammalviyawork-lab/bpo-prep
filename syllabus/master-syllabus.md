@@ -1,40 +1,123 @@
 # SBI PO 2027 — Master Syllabus Framework
 
-Status: Provisional preparation framework. Verify against the official SBI PO 2027 notification when released.
+> **Status:** Provisional preparation framework. This is a preparation syllabus, not an official SBI PO 2027 notification. Verify the final exam pattern and syllabus against the official notification when released.
+>
+> **Scope:** This section records syllabus topics only. Study schedules, topic status, resources and performance tracking belong in their respective planning/progress files.
 
-## Prelims
+## 1. Prelims Syllabus
 
-### Quantitative Aptitude
-Number system; simplification and approximation; fractions and decimals; squares and square roots; percentage; ratio and proportion; average; profit, loss and discount; simple and compound interest; partnership; mixture and alligation; time and work; pipes and cisterns; time, speed and distance; trains; boats and streams; ages and number problems; data interpretation using tables, bar graphs, pie charts, line graphs and mixed sets.
+### 1.1 Quantitative Aptitude
 
-### Reasoning Ability
-Inequality; syllogism; direction sense; blood relations; ranking and order; alphanumeric series; coding-decoding; pair formation; linear and circular seating; floor/flat puzzles; box puzzles; scheduling/distribution puzzles; input-output; data sufficiency; logical and critical reasoning.
+| Area | Topic-wise syllabus |
+|---|---|
+| Number fundamentals | Number Systems; factors and multiples; divisibility; fractions and decimals |
+| Calculation and simplification | Simplification; Approximation; squares and square roots |
+| Arithmetic | Percentage; Ratio & Proportion; Average; Profit & Loss; Discount |
+| Commercial mathematics | Simple Interest; Compound Interest; Partnership |
+| Mixtures and work | Mixtures & Alligations; Time & Work; Pipes & Cisterns |
+| Speed and distance | Time & Distance; Problems on Trains; Boats & Streams |
+| Other arithmetic | Problems on Ages; Problems on Numbers |
+| Algebraic topics | Surds & Indices |
+| Advanced topics | Permutation, Combination & Probability |
+| Data Interpretation | Tabulation; Data Interpretation using tables, Bar Graphs, Pie Charts, Line Graphs and mixed sets |
 
-### English Language
-Parts of speech; subject-verb agreement; tenses; articles and prepositions; pronouns and conjunctions; error detection; sentence correction; fillers; cloze test; para jumbles; reading comprehension; vocabulary and contextual usage.
+### 1.2 Reasoning Ability
 
-## Mains
+| Area | Topic-wise syllabus |
+|---|---|
+| Series and patterns | Alphanumeric Series; Alphabet Test; Sequence & Series |
+| Arrangement and order | Ranking & Order; Seating Arrangement (linear and circular) |
+| Puzzles | Floor/Flat Puzzles; Box-based Puzzles; Scheduling and Distribution Puzzles |
+| Logical reasoning | Logical Reasoning; Critical Reasoning |
+| Relationships and directions | Blood Relations; Directions and Distances |
+| Coding and inequalities | Coding-Decoding; Coded Inequalities; Inequality |
+| Analytical reasoning | Syllogism; Input-Output |
+| Data-based reasoning | Data Sufficiency; Tabulation |
 
-### Reasoning & Computer Aptitude
-High-level seating arrangements and puzzles; analytical and critical reasoning; inference; data sufficiency; input-output; coding-decoding; computer fundamentals; operating systems; computer architecture basics; networking and internet; databases; cybersecurity basics and computer terminology.
+### 1.3 English Language
 
-### Data Analysis & Interpretation
-Tabular, bar, line, pie, mixed and caselet DI; missing/incomplete DI; arithmetic-based DI; percentage, ratio, average and comparison calculations; data sufficiency and quantitative reasoning; probability and permutations/combinations where relevant to the notified pattern.
+| Area | Topic-wise syllabus |
+|---|---|
+| Reading | Reading Comprehension |
+| Vocabulary | Vocabulary; contextual usage; Multiple Meaning Words; Word Association |
+| Fillers and completion | Fill in the Blanks; Sentence Completion; Paragraph Completion |
+| Sentence arrangement | Para Jumbles |
+| Cloze | Cloze Test |
+| Grammar and usage | Parts of Speech; Nouns; Pronouns; Verbs; Tenses; Subject–Verb Agreement; Articles; Prepositions; Conjunctions |
+| Error and improvement | Error Spotting; Error Detection; Sentence Correction; Sentence Improvement |
 
-### General / Economy / Banking Awareness
-Indian banking structure; RBI roles and functions; monetary policy; CRR, SLR, repo and related concepts; banking products and terminology; financial institutions and regulators; financial markets; government schemes and financial inclusion; Indian economy and macroeconomic indicators; Budget and Economic Survey; national/international current affairs; reports, indices, appointments and financial-sector developments.
+## 2. Mains Syllabus
 
-### English Language
-Advanced reading comprehension; vocabulary in context; grammar and usage; cloze; contextual fillers; para jumbles; sentence completion and correction; descriptive writing preparation.
+### 2.1 Data Analysis & Interpretation
 
-### Descriptive Writing
-Essay and letter writing; precis or other tasks only if included in the official notification; structure, coherence, grammar, clarity and time management.
+| Area | Topic-wise syllabus |
+|---|---|
+| Graph-based DI | Tabular Graph; Line Graph; Bar Graph; Pie Charts; Radar Graph |
+| Caselet and complex DI | Caselet DI; Missing Case DI; Let-it-Case DI; Charts & Tables; Double/Multiple Data Sets |
+| Quantitative analysis | Arithmetic-based DI; Percentage; Ratio; Average; Comparison and calculation-based questions |
+| Advanced quantitative topics | Probability; Permutation & Combination |
+| Data reasoning | Data Sufficiency; quantitative reasoning |
 
-## Phase III
-Psychometric assessment familiarisation; Group Exercise; Personal Interview; banking/economy/current-affairs discussion; personal profile, education and work-experience questions; situational judgement and communication.
+### 2.2 Reasoning Ability & Computer Aptitude
 
-## Quantitative Aptitude — user's R.S. Aggarwal book mapping
-Chapter names and page ranges below are transcribed from the user's photographed contents pages. Confirm against the physical copy if page numbering differs.
+| Area | Topic-wise syllabus |
+|---|---|
+| Seating and arrangement | Circular Seating Arrangement; Linear Seating Arrangement |
+| Puzzles and analytical sets | Scheduling; Double Lineup; Ordering and Ranking |
+| Logical reasoning | Syllogism; Verbal Reasoning; Critical Reasoning; Analytical and Decision Making; Course of Action |
+| Relationships and directions | Blood Relations; Directions and Distances |
+| Coding and input-output | Coding-Decoding; Code Inequalities; Input-Output |
+| Data reasoning | Data Sufficiency |
+| Computer fundamentals | Computer Fundamentals; Operating Systems; Computer Architecture Basics |
+| Computer applications | Networking and Internet; Databases; Cybersecurity Basics; Computer Terminology |
+
+### 2.3 General / Economy / Banking Awareness
+
+| Area | Topic-wise syllabus |
+|---|---|
+| Current and general awareness | Current Affairs; General Knowledge; Static Awareness |
+| Banking awareness | Banking Awareness; Banking Terminologies and Knowledge |
+| Financial awareness | Financial Awareness; Financial Institutions and Regulators; Financial Markets |
+| Insurance | Principles of Insurance |
+| Economy | Indian Economy; economic and financial developments; key macroeconomic indicators |
+| Policy and government | Monetary Policy; Budget; Economic Survey; Government Schemes; Financial Inclusion |
+| Banking concepts | RBI roles and functions; banking products; banking structure; regulatory and policy developments |
+| Current developments | Reports; Indices; Appointments; National and International Affairs; financial-sector developments |
+
+### 2.4 English Language
+
+| Area | Topic-wise syllabus |
+|---|---|
+| Reading | Reading Comprehension |
+| Grammar | Grammar and usage; Tenses; sentence structure |
+| Vocabulary | Vocabulary; Word Association |
+| Fillers and cloze | Fill in the Blanks; Cloze Test |
+| Sentence arrangement | Para Jumbles |
+| Error and improvement | Error Spotting; Sentence Improvement |
+| Verbal ability | Verbal Ability; Sentence Completion |
+
+### 2.5 Descriptive English
+
+| Area | Topic-wise syllabus |
+|---|---|
+| Writing tasks | Essay Writing; Letter Writing |
+| Writing skills | Structure; coherence; clarity; grammar; vocabulary; time management |
+
+The PDF lists an English Descriptive Test. Essay and letter writing are retained as preparation areas; other possible task types should be added only if confirmed by the applicable official notification.
+
+## 3. Phase III — Group Exercise & Interview
+
+| Area | Topic-wise preparation syllabus |
+|---|---|
+| Group Exercise | Communication; structured discussion; teamwork; clarity of thought |
+| Interview fundamentals | Personal profile; education; work experience; strengths and career motivation |
+| Banking and economy | Banking concepts; economy; financial awareness; current affairs |
+| Situational assessment | Situational judgement; decision-making; problem-solving |
+| Communication | Verbal communication; confidence; clarity; concise responses |
+
+## 4. Quantitative Aptitude — R.S. Aggarwal Book Mapping
+
+Chapter names and page ranges below are transcribed from the user's older edition contents reference. Confirm against the physical copy if pagination differs.
 
 | Ch. | Book topic | Pages | Initial priority |
 |---:|---|---:|---|
@@ -78,5 +161,10 @@ Chapter names and page ranges below are transcribed from the user's photographed
 | 38 | Pie Charts | 695–708 | Core DI foundation |
 | 39 | Line Graphs | 709–726 | Core DI foundation |
 
-## Book-use policy
-Use the older R.S. Aggarwal book for stable concepts and standard exercises. Do not assume every chapter has equal SBI PO relevance. Supplement modern puzzles, high-level DI, speed-based patterns and current affairs with recent exam material. Reasoning and English book titles/editions are not yet confirmed. Use current official and reliable sources for Banking Awareness.
+## 5. Book-use Policy
+
+- Use the older R.S. Aggarwal book for stable concepts and standard exercises. Do not assume every chapter has equal SBI PO relevance.
+- Supplement modern puzzles, high-level DI, speed-based patterns and current affairs with recent exam material.
+- Reasoning and English book titles/editions are not yet confirmed. Do not assign unverified book-page references.
+- Use current official and reliable sources for Banking Awareness.
+- Treat this master syllabus as a topic inventory. The applicable SBI PO notification takes precedence if the official pattern or syllabus differs.
