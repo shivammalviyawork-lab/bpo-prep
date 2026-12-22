@@ -1,8 +1,8 @@
 subject,stage,topic,source_or_book_chapter,status,started_on,completed_on,assessment_score,assessment_total,accuracy_percent,notes
-Quantitative Aptitude,Prelims,Number System,"R.S. Aggarwal Ch 1 pp. 3-29",Assessment pending,,,,,,Lesson delivered; homework not yet assessed
+Quantitative Aptitude,Prelims,Number System,"R.S. Aggarwal Ch 1 pp. 3-29",In Progress,2026-12-21,,4,5,80,"Lesson covered number classifications, even/odd, prime/composite, divisibility rules 2–12 and missing-digit applications. Independent assessment 4/5. Weak area: prime/composite classification; Q5: 91 is composite (7×13). Revisit before marking complete."
 Quantitative Aptitude,Prelims,HCF and LCM,"R.S. Aggarwal Ch 2 pp. 30-45",Not started,,,,,,
 Quantitative Aptitude,Prelims,Decimal Fractions,"R.S. Aggarwal Ch 3 pp. 46-66",Not started,,,,,,
-Quantitative Aptitude,Prelims,Simplification,"R.S. Aggarwal Ch 4 pp. 67-116",Not started,,,,,,Planned for 15 Dec 2026
+Quantitative Aptitude,Prelims,Simplification,"R.S. Aggarwal Ch 4 pp. 67-116",Not started,,,,,,
 Quantitative Aptitude,Prelims,Square Roots and Cube Roots,"R.S. Aggarwal Ch 5 pp. 117-138",Not started,,,,,,
 Quantitative Aptitude,Prelims,Average,"R.S. Aggarwal Ch 6 pp. 139-160",Not started,,,,,,
 Quantitative Aptitude,Prelims,Problems on Numbers,"R.S. Aggarwal Ch 7 pp. 161-181",Not started,,,,,,
@@ -31,7 +31,7 @@ Data Analysis and Interpretation,Mains,Bar Graphs,"R.S. Aggarwal Ch 37 pp. 676-6
 Data Analysis and Interpretation,Mains,Pie Charts,"R.S. Aggarwal Ch 38 pp. 695-708",Not started,,,,,,
 Data Analysis and Interpretation,Mains,Line Graphs,"R.S. Aggarwal Ch 39 pp. 709-726",Not started,,,,,,
 Reasoning Ability,Prelims,Core reasoning topics,See syllabus/master-syllabus.md,Not started,,,,,,
-English Language,Prelims,Grammar vocabulary and reading comprehension,See syllabus/master-syllabus.md,Not started,,,,,,
+English Language,Prelims,"Basic sentence structure and Nouns",See syllabus/master-syllabus.md,Completed,2026-12-21,2026-12-21,15,15,100,"Covered sentence completeness, subject-predicate, S+V(+O) patterns and common errors; nouns: five types, identification, countable/uncountable usage and possessives. Practice 5/5 + assessment 10/10. No recurring errors identified."
 General and Banking Awareness,Mains,Banking economy and current affairs,See syllabus/master-syllabus.md,Not started,,,,,,
 Reasoning and Computer Aptitude,Mains,Advanced reasoning and computer aptitude,See syllabus/master-syllabus.md,Not started,,,,,,
 English Language,Mains,Advanced English,See syllabus/master-syllabus.md,Not started,,,,,,
